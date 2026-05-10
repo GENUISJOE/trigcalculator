@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Trigonometry Calculator</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="container">
+        <div class="calculator-section">
+            <h1>Right-Angled Triangle Trigonometry Calculator</h1>
+            <p>Enter at least two values (angles in degrees, sides in any unit). The right angle is 90°.</p>
+            
+            <form id="trigForm">
+                <label>Angle A (degrees):</label>
+                <input type="number" id="angleA" step="0.01" min="0" max="89">
+                
+                <label>Angle B (degrees):</label>
+                <input type="number" id="angleB" step="0.01" min="0" max="89">
+                
+                <label>Side a (opposite A):</label>
+                <input type="number" id="sideA" step="0.01" min="0">
+                
+                <label>Side b (opposite B):</label>
+                <input type="number" id="sideB" step="0.01" min="0">
+                
+                <label>Side c (hypotenuse):</label>
+                <input type="number" id="sideC" step="0.01" min="0">
+                
+                <button type="button" onclick="calculateTrig()">Calculate</button>
+            </form>
+            
+            <div id="results"></div>
+            <div id="explanation"></div>
+        </div>
+        
+        <div class="diagram-section">
+            <img src="https://www.mathplanet.com/Oldsite/media/43378/triangle14.png" alt="Right-Angled Triangle Diagram" width="300" height="auto">
+        </div>
+    </div>
+    
+    <script src="script.js"></script>
+</body>
+</html>
